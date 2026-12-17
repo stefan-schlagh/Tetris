@@ -337,7 +337,8 @@ public class PlayingArea extends JPanel implements Runnable{
         currentPiece.init();
         nextPiece = Piece.getPiece(Piece.getRandPNumber());
 
-        areaChangeListener.nextPiece();
+        if(areaChangeListener != null)
+            areaChangeListener.nextPiece();
     }
 
     @Override
